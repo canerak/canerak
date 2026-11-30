@@ -9,5 +9,6 @@ I have worked as a retoucher and designer for about seventeen years. I also phot
 **On GitHub**
 
 - [**fitil**](https://github.com/canerak/fitil): an open-hardware LED candle board with 144 amber LEDs, an ESP32-S3 and USB-C. KiCad files ready to order from JLCPCB.
+- [**desk**](https://github.com/canerak/desk): a private Cloudflare Worker that posts my site's stories to Instagram and Threads, behind Cloudflare Access.
 
 [canerak.com](https://canerak.com) · [Journal](https://canerak.com/journal/) · [Instagram](https://www.instagram.com/canerak/)
