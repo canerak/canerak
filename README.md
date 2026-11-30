@@ -4,7 +4,7 @@
   <img alt="Caner Ak. One practice across images, software and hardware. One standard of detail." src="assets/kunye-light.png">
 </picture>
 
-I have worked as a retoucher and designer for about seventeen years. I also photograph, and I build small devices and the apps that go with them. The finished work lives at [canerak.com](https://canerak.com); the parts you can build yourself live here.
+I have worked as a retoucher and designer for about seventeen years. I also build small devices and the apps that go with them. The finished work lives at [canerak.com](https://canerak.com); the parts you can build yourself live here.
 
 **On GitHub**
 
